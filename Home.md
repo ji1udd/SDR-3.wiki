@@ -1,4 +1,4 @@
-# SDR-3 1W Transceiver »ì‹L
+# SDR-3 1W Transceiver »ìƒƒ‚
 
 <img src="img/SDR3_casing_overview.JPG" width="480px">
 
