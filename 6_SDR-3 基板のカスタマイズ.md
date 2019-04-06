@@ -28,3 +28,11 @@
 
 <img src="img/SDR3_rewinded_T1_result.jpg" width="480px">
 
+
+## ロータリーエンコーダ
+ * キット付属のロータリーエンコーダはシャフトが短いため ケーシング時にシャフト長が不足。
+ * 数年前に ebayで購入した KY-040 M60 のロータリーエンコーダに交換。ツマミは サトーパーツ製 K4071。
+ * 下記写真は ebayから 拝借 (購入当時の写真)
+
+<img src="img/ebay_encoder_ky040.jpg" width="120px">
+
