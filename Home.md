@@ -1,6 +1,6 @@
 # SDR-3 1W Transceiver 製作メモ
 
-<img src="img/SDR3_casing_overview.JPG" width="480px">
+<img src="img/SDR3_casing_overview2.JPG" width="480px">
 
 詳細は右欄のメニューを選択して下さい
 
