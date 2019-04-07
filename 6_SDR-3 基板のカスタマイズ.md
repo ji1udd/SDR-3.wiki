@@ -5,6 +5,9 @@
 
 <img src="img/SDR3_BPF_7M.jpg" width="240px">
 
+ * BPF特性
+<img src="img/SDR3_BPF_7M_result.jpg" width="320px">
+
 
 ## R5
  * IC2 の Vcc電圧が 3.7V程度と高かったので、オリジナルの47Ωを 68Ωに変更。
