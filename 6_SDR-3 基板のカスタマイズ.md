@@ -1,12 +1,22 @@
-## バンドパスフィルタ
+## バンドパスフィルタ1 ( 40m )
  * 送信時の挿入ロスが大きかったため、インダクタ L1, L2, L3 は、キット同梱のアキシャルタイプのインダクタからトロイダルコアを使ったインダクタに換装した。
  * トロイダルコアは、T37-2(Red)を用い、巻き数は 34回とした。
- * 実装されている キャパシタ C3, C4, C5, C9, C11, C13, C15 の耐圧が不明だったため、耐圧100V CG0(NP0)品に換装した。効果は不明。換装は不要だった可能性あり。
+ * 実装されている キャパシタ C3, C4, C5, C9, C11, C13, C15 の耐圧が不明だったため、耐圧100V C0G(NP0)品に換装した。効果は不明。換装は不要だった可能性あり。
 
 <img src="img/SDR3_BPF_7M.jpg" width="240px">
 
  * BPF特性
 <img src="img/SDR3_BPF_7M_result.jpg" width="320px">
+
+## バンドパスフィルタ2 ( 30m )
+ * BPF2 に 30mバンド用 BPF を実装。
+<img src="img/SDR3_BPF2_30m.jpg" width="240px">
+
+ * 回路図
+<img src="img/SDR3_BPF2_30m_schematic.jpg" width="320px">
+
+ * BPF特性
+<img src="img/SDR3_BPF2_30m_result.jpg" width="320px">
 
 
 ## R5
