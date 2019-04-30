@@ -49,3 +49,27 @@
 
 <img src="img/ebay_encoder_ky040.jpg" width="120px">
 
+
+## 「電源電圧が5.2V以上で送受信すると信号がでなくなる」の対策
+ * C66 の上に 10uF の積層セラミックコンデンサ (GRM219R61E106KA)をスタック実装。
+
+<img src="img/SDR3_added_10uF_to_C66.jpg" width="120px">
+
+
+## サイドトーン用LPF
+ * 小さな蛇の目基板上に チップ部品を使って回路を構成し、両面テープで SDR-3D基板上に固定。更に耐熱テープで保護。
+
+<img src="img/SDR3_sidetone_LPF.jpg" width="120px">
+
+
+## バッテリ電圧モニタ用分圧器
+ * 小さな蛇の目基板上に チップ部品を使って回路を構成し、両面テープで SDR-3D基板上に固定。
+
+<img src="img/SDR3_VBat_devider.jpg" width="120px">
+
+
+## External PTT駆動用デジトラ
+ * R38のランドとUSBコネクタの空きランドを利用してデジトラを実装。
+
+<img src="img/SDR3_ExtPTT.jpg" width="120px">
+
