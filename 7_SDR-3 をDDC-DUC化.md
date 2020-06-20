@@ -2,7 +2,7 @@
 
 HFオールバンド対応、RFダイレクトサンプリング、ローパスフィルタバンク搭載
 
-<img src="img/DDC-DUC_board_assembled.jpg" width="240px">
+<img src="img/DDC-DUC_board_assembled.jpg" width="360px">
 <img src="img/DDC-DUC_board_bare_front.jpg" width="240px">
 <img src="img/DDC-DUC_board_bare_back.jpg" width="240px">
 
