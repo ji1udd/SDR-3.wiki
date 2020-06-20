@@ -1,4 +1,4 @@
-# SDR-3 1W Transceiver 製作メモ
+# SDR-3 Transceiver 製作メモ
 
 <img src="img/SDR3_casing_overview3.JPG" width="480px">
 
@@ -11,3 +11,4 @@
  * スイッチパネル / USBインターフェイス基板
  * オーディオ / キーヤー・インターフェイス基板
  * SDR-3 基板のカスタマイズ
+ * SDR-3 を RFダイレクトサンプリングトランシーバにする(DDC-DUC化)
