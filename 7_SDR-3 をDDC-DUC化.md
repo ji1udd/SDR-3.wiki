@@ -1,6 +1,4 @@
-## SDR-3 の DDC/DUC 化
-
-HFオールバンド対応、RFダイレクトサンプリング、ローパスフィルタバンク搭載
+## HFオールバンド対応、RFダイレクトサンプリング、ローパスフィルタバンク搭載
 
 <img src="img/DDC-DUC_board_assembled.jpg" width="360px">
 <img src="img/DDC-DUC_board_bare_front.jpg" width="240px">
