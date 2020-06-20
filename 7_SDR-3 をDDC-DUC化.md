@@ -3,6 +3,7 @@
 <img src="img/DDC-DUC_board_assembled.jpg" width="360px">
 <img src="img/DDC-DUC_board_bare_front.jpg" width="240px">
 <img src="img/DDC-DUC_board_bare_back.jpg" width="240px">
+<img src="img/SDR-3D_I2S3_connection.jpg" width="240px">
 
  * [‰ñ˜H}](https://github.com/ji1udd/SDR-3/tree/master/hardware/Doc/Schematic_DDC-DUC.pdf)
  * [•”•i•\](https://github.com/ji1udd/SDR-3/tree/master/hardware/Doc/BOM_DDC-DUC.pdf)
