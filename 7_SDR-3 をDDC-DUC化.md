@@ -1,9 +1,10 @@
 ## HFオールバンド対応、RFダイレクトサンプリング、ローパスフィルタバンク搭載
 
-<img src="img/DDC-DUC_board_assembled.jpg" width="360px">
+<img src="img/DDC-DUC_board_assembled.jpg" width="350px">
+<img src="img/SDR-3D_I2S3_connection.jpg" width="150px">
 <img src="img/DDC-DUC_board_bare_front.jpg" width="240px">
 <img src="img/DDC-DUC_board_bare_back.jpg" width="240px">
-<img src="img/SDR-3D_I2S3_connection.jpg" width="240px">
+
 
  * [回路図](https://github.com/ji1udd/SDR-3/tree/master/hardware/Doc/Schematic_DDC-DUC.pdf)
  * [部品表](https://github.com/ji1udd/SDR-3/tree/master/hardware/Doc/BOM_DDC-DUC.pdf)
