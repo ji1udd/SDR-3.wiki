@@ -9,6 +9,10 @@
  * [回路図](https://github.com/ji1udd/SDR-3/tree/master/hardware/Doc/Schematic_DDC-DUC.pdf)
  * [部品表](https://github.com/ji1udd/SDR-3/tree/master/hardware/Doc/BOM_DDC-DUC.pdf)
 
+## ブロック図
+
+<img src="img/DDC-DUC_frontend_block_diagram.jpg" width="480px">
+
 ## 構成
  * Hermes-Lite プロジェクト の成果(回路,firmware)を活用しています。Hermes-Lite2基板をそのまま流用する(FPGAのfirmwareは入れ替えて)ことも考えましたが、現在の筐体にコンパクトに収めたかったので新規に基板を作りました。
  * AD9866 は 受信用のRFアンプとADC、送信用のDACを内蔵しています。
