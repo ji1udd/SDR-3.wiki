@@ -11,7 +11,7 @@
 
 ## ブロック図
 
-<img src="img/DDC-DUC_frontend_block_diagram.jpg" width="480px">
+<img src="img/DDC-DUC_frontend_block_diagram.jpg" width="640px">
 
 ## 構成
  * Hermes-Lite プロジェクト の成果(回路,firmware)を活用しています。Hermes-Lite2基板をそのまま流用する(FPGAのfirmwareは入れ替えて)ことも考えましたが、現在の筐体にコンパクトに収めたかったので新規に基板を作りました。
