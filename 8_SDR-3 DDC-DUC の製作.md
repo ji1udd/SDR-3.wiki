@@ -1,7 +1,9 @@
 #SDR-3 DDC-DUC の製作
 ## DDC-DCU基板の組立
- * [回路図](https://github.com/ji1udd/SDR-3/tree/master/hardware/Doc/Schematic_DDC-DUC.pdf)
- * [部品表](https://github.com/ji1udd/SDR-3/tree/master/hardware/Doc/BOM_DDC-DUC.pdf)
+ * [基板回路図](https://github.com/ji1udd/SDR-3/tree/master/hardware/Doc/Schematic_DDC-DUC.pdf)
+ * [基板部品表](https://github.com/ji1udd/SDR-3/tree/master/hardware/Doc/BOM_DDC-DUC.pdf)
+ * [全体回路図](https://github.com/ji1udd/SDR-3/tree/master/hardware/Doc/Schematic_SDR-3-DDC-DUC_connection.pdf)
+ 
 
  * Silicon Labs製のオシレータは購入時に 73.728MHz にプログラミングしてもらう必要があります。
  * FPGA MAX10 として 規模の大きい 10M40と10M50 は使用できません。これらはピン配置が異なります。つまり大は小を兼ねません。10M25までは使えるハズですが、使用実績があるのは今のところ 10M16 のみです。
@@ -39,6 +41,7 @@
  * ロータリーエンコーダの機能選択については Waterfall関連の設定を除いて、時間経過によりデフォルト機能に戻らないようにしました。現在どの機能になっているかわかるようにLCDに表示しました。
  * ロータリーエンコーダを周波数ステップの選択機能から通常のチューニングダイヤルの機能に戻したい場合は、エンコーダSWを3回押さなくても1回押せば時間経過によりチューニングダイヤル機能に戻ることができます。
  * 周波数ステップは周波数表示に下線で表示するようにしました。
+ * CWモードでJack(Mic)のPTTをオンにした時に連続キャリアが出るようにしました（外部アンテナチューナの調整用を意図）。
  * Xtal filter や BPF の特性を測定する機能は回路構成上不可のため削除しました。SW1の長押しで Tranceiver 画面と setting 画面 との間を直接行き来します。  
 
 <img src="img/DDC-DUC_gui.jpg" width="240px">
