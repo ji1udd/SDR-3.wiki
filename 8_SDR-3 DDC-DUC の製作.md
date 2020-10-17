@@ -28,7 +28,7 @@
  * LED1: ADC入力が飽和に近い適度に大きいレベルのときに点灯
  
 
-## STM32F405 ファームウェア
+## STM32F405 ファームウェア Ver1.0
  * トランジスタ技術 2018年9月号 付録DVD に対する 差分となります。
  * パッチプログラム(.exe) が 本github の firmware_ddc-duc ファルダ下に置いてあります。
  * [パッチ作業手順書はこちら](https://github.com/ji1udd/SDR-3/tree/master/firmware_ddc-duc/Doc/HowToMake_SDR-3_DDC_DUC_firmware.pdf)
@@ -45,3 +45,12 @@
  * Xtal filter や BPF の特性を測定する機能は回路構成上不可のため削除しました。SW1の長押しで Tranceiver 画面と setting 画面 との間を直接行き来します。  
 
 <img src="img/DDC-DUC_gui.jpg" width="240px">
+
+
+## チューニング操作性の改善 (2020/10/17)
+ * 周波数ステップの変更を併用しながら、チューニング操作をするのは煩わしいのでチューニング操作におけるアクセラレーション機能の改善を図りました。
+ * Settingメニューでチューニングツマミを早回しした時のアクセラレーションレベルを 0から7までの8通りの中から選択できます。
+ * RE1 ロータリーエンコーダのクリック外し改造が必要です。 [中国製エンコーダ改造手順書](https://github.com/ji1udd/SDR-3/tree/master/hardware/modify_ChineseRotaryEncoder.pdf)
+ * RE1 ロータリーエンコーダ出力をGPIOで読み取るため SDR-3D基板の改造が必要です。[エンコーダGPIO読取改造手順書](https://github.com/ji1udd/SDR-3/tree/master/hardware/modify_SDR-3D_for_RE1_readout_using_GPIO.pdf)
+ * RE2 ロータリーエンコーダについは変更ありません（エンコーダの改造も不要）。
+ * STM32F405ファームウェア 改版 Ver1.1：トランジスタ技術 2018年9月号 付録DVD に対する差分のパッチプログラムが、firmware_ddc-duc/Patch/201017_v11 ファルダ下に置いてあります。
